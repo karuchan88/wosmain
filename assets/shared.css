@@ -41,3 +41,13 @@ body { padding-top: 78px; }
  .menu-toggle[aria-expanded="true"] .menu-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 }
 @media (prefers-reduced-motion: reduce) { .menu-line { transition: none; } }
+
+/* Footer Navigation Links */
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
