@@ -51,3 +51,14 @@ body { padding-top: 78px; }
     flex-wrap: wrap;
     gap: 20px;
 }
+
+/* Preserve Client Portal navigation text color */
+
+.nav-links a.portal-link,
+.nav-links a.portal-link:hover,
+.nav-links a.portal-link:focus-visible,
+.nav-links a.portal-link:active,
+.nav-links a.portal-link.current,
+.nav-links a.portal-link[aria-current="page"] {
+    color: var(--navy);
+}
